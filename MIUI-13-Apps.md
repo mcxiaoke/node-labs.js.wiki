@@ -186,6 +186,8 @@
 
 # 小米应用
 
+| 标记 |  应用   | 包名  |
+| ---- |  ----  | ----  |
 |  | WAPI证书(WAPIcertificate) | com.wapi.wapicertmanage
 |  | 小米商城系统组件(MiStoreSystemComponents) | com.xiaomi.ab
 | ★ | 小米帐号(MiAccount) | com.xiaomi.account
@@ -231,6 +233,8 @@
 
 # 固件组件（都不建议删）
 
+| 标记 |  应用   | 包名  |
+| ---- |  ----  | ----  |
 |  | Unknown | com.modemdebug
 |  | Unknown | com.qti.diagservices
 |  | Unknown | com.qti.dpmserviceUnknown
@@ -272,6 +276,8 @@
 
 # 预装应用
 
+| 标记 |  应用   | 包名  |
+| ---- |  ----  | ----  |
 |  | 万能遥控(MiRemote) | com.duokan.phone.remotecontroller
 |  | 阅读(阅读) | com.duokan.reader
 |  | 小米文档查看器（WPS定制）(MiDocViewer(PoweredbyWPS)) | cn.wps.moffice_eng.xiaomi.lite
